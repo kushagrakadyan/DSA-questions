@@ -280,6 +280,7 @@
 | [0242-valid-anagram](https://github.com/kushagrakadyan/DSA-questions/tree/main/0242-valid-anagram/) | Easy |
 | [0721-accounts-merge](https://github.com/kushagrakadyan/DSA-questions/tree/main/0721-accounts-merge/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/kushagrakadyan/DSA-questions/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kushagrakadyan/DSA-questions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kushagrakadyan/DSA-questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -441,6 +442,7 @@
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/kushagrakadyan/DSA-questions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Suffix Array
 | Problem Name | Difficulty |
@@ -449,6 +451,7 @@
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/kushagrakadyan/DSA-questions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Design
 | Problem Name | Difficulty |
@@ -458,4 +461,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/kushagrakadyan/DSA-questions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 <!---LeetCode Topics End-->
