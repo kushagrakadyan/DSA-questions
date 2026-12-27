@@ -277,6 +277,7 @@
 | [0020-valid-parentheses](https://github.com/kushagrakadyan/DSA-questions/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/kushagrakadyan/DSA-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
+| [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [0242-valid-anagram](https://github.com/kushagrakadyan/DSA-questions/tree/main/0242-valid-anagram/) | Easy |
 | [0686-repeated-string-match](https://github.com/kushagrakadyan/DSA-questions/tree/main/0686-repeated-string-match/) | Medium |
 | [0721-accounts-merge](https://github.com/kushagrakadyan/DSA-questions/tree/main/0721-accounts-merge/) | Medium |
@@ -443,6 +444,7 @@
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/kushagrakadyan/DSA-questions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Suffix Array
@@ -452,6 +454,7 @@
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/kushagrakadyan/DSA-questions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Design
@@ -465,20 +468,27 @@
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [0686-repeated-string-match](https://github.com/kushagrakadyan/DSA-questions/tree/main/0686-repeated-string-match/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [0686-repeated-string-match](https://github.com/kushagrakadyan/DSA-questions/tree/main/0686-repeated-string-match/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [0686-repeated-string-match](https://github.com/kushagrakadyan/DSA-questions/tree/main/0686-repeated-string-match/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Boyer–Moore String-Search Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0686-repeated-string-match](https://github.com/kushagrakadyan/DSA-questions/tree/main/0686-repeated-string-match/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 <!---LeetCode Topics End-->
