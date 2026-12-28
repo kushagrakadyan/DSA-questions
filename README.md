@@ -183,6 +183,7 @@
 | [0066-plus-one](https://github.com/kushagrakadyan/DSA-questions/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/kushagrakadyan/DSA-questions/tree/main/0070-climbing-stairs/) | Easy |
+| [0263-ugly-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0268-missing-number/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/kushagrakadyan/DSA-questions/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kushagrakadyan/DSA-questions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
