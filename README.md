@@ -181,6 +181,7 @@
 | [0048-rotate-image](https://github.com/kushagrakadyan/DSA-questions/tree/main/0048-rotate-image/) | Medium |
 | [0062-unique-paths](https://github.com/kushagrakadyan/DSA-questions/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/kushagrakadyan/DSA-questions/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/kushagrakadyan/DSA-questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0268-missing-number/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/kushagrakadyan/DSA-questions/tree/main/0368-largest-divisible-subset/) | Medium |
@@ -278,6 +279,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/kushagrakadyan/DSA-questions/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/kushagrakadyan/DSA-questions/tree/main/0049-group-anagrams/) | Medium |
+| [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [0242-valid-anagram](https://github.com/kushagrakadyan/DSA-questions/tree/main/0242-valid-anagram/) | Easy |
@@ -299,6 +301,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/kushagrakadyan/DSA-questions/tree/main/0054-spiral-matrix/) | Medium |
+| [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/kushagrakadyan/DSA-questions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kushagrakadyan/DSA-questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kushagrakadyan/DSA-questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -420,6 +423,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [0268-missing-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0268-missing-number/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
