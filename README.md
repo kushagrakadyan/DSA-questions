@@ -111,6 +111,7 @@
 | [0120-triangle](https://github.com/kushagrakadyan/DSA-questions/tree/main/0120-triangle/) | Medium |
 | [0130-surrounded-regions](https://github.com/kushagrakadyan/DSA-questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0169-majority-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0169-majority-element/) | Easy |
+| [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
 | [0198-house-robber](https://github.com/kushagrakadyan/DSA-questions/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/kushagrakadyan/DSA-questions/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0213-house-robber-ii/) | Medium |
@@ -260,6 +261,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/kushagrakadyan/DSA-questions/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kushagrakadyan/DSA-questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/kushagrakadyan/DSA-questions/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -270,6 +272,7 @@
 | [0018-4sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/kushagrakadyan/DSA-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0169-majority-element/) | Easy |
+| [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
 | [0242-valid-anagram](https://github.com/kushagrakadyan/DSA-questions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0268-missing-number/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/kushagrakadyan/DSA-questions/tree/main/0368-largest-divisible-subset/) | Medium |
@@ -289,6 +292,7 @@
 | [0049-group-anagrams](https://github.com/kushagrakadyan/DSA-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
+| [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
 | [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [0242-valid-anagram](https://github.com/kushagrakadyan/DSA-questions/tree/main/0242-valid-anagram/) | Easy |
 | [0686-repeated-string-match](https://github.com/kushagrakadyan/DSA-questions/tree/main/0686-repeated-string-match/) | Medium |
