@@ -17,6 +17,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kushagrakadyan/DSA-questions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/kushagrakadyan/DSA-questions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/kushagrakadyan/DSA-questions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/kushagrakadyan/DSA-questions/tree/main/2540-minimum-common-value/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/kushagrakadyan/DSA-questions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/kushagrakadyan/DSA-questions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -141,6 +142,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/kushagrakadyan/DSA-questions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/kushagrakadyan/DSA-questions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kushagrakadyan/DSA-questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2540-minimum-common-value](https://github.com/kushagrakadyan/DSA-questions/tree/main/2540-minimum-common-value/) | Easy |
@@ -300,6 +302,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/kushagrakadyan/DSA-questions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1392-longest-happy-prefix](https://github.com/kushagrakadyan/DSA-questions/tree/main/1392-longest-happy-prefix/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kushagrakadyan/DSA-questions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kushagrakadyan/DSA-questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/kushagrakadyan/DSA-questions/tree/main/2409-count-days-spent-together/) | Easy |
@@ -442,6 +445,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0169-majority-element/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/kushagrakadyan/DSA-questions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
