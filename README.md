@@ -297,6 +297,7 @@
 | [0020-valid-parentheses](https://github.com/kushagrakadyan/DSA-questions/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/kushagrakadyan/DSA-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
+| [0125-valid-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0125-valid-palindrome/) | Easy |
 | [0132-palindrome-partitioning-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
 | [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
@@ -418,6 +419,7 @@
 | ------- | ------- |
 | [0018-4sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0027-remove-element/) | Easy |
+| [0125-valid-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0125-valid-palindrome/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kushagrakadyan/DSA-questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kushagrakadyan/DSA-questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kushagrakadyan/DSA-questions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
