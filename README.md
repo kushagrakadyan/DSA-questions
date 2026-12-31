@@ -195,6 +195,7 @@
 | [0066-plus-one](https://github.com/kushagrakadyan/DSA-questions/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/kushagrakadyan/DSA-questions/tree/main/0070-climbing-stairs/) | Easy |
+| [0089-gray-code](https://github.com/kushagrakadyan/DSA-questions/tree/main/0089-gray-code/) | Medium |
 | [0263-ugly-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0268-missing-number/) | Easy |
 | [0279-perfect-squares](https://github.com/kushagrakadyan/DSA-questions/tree/main/0279-perfect-squares/) | Medium |
@@ -449,6 +450,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
+| [0089-gray-code](https://github.com/kushagrakadyan/DSA-questions/tree/main/0089-gray-code/) | Medium |
 | [0268-missing-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0268-missing-number/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -535,4 +537,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/kushagrakadyan/DSA-questions/tree/main/0022-generate-parentheses/) | Medium |
+| [0089-gray-code](https://github.com/kushagrakadyan/DSA-questions/tree/main/0089-gray-code/) | Medium |
 <!---LeetCode Topics End-->
