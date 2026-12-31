@@ -337,6 +337,7 @@
 | [0802-find-eventual-safe-states](https://github.com/kushagrakadyan/DSA-questions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/kushagrakadyan/DSA-questions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/kushagrakadyan/DSA-questions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/kushagrakadyan/DSA-questions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/kushagrakadyan/DSA-questions/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
