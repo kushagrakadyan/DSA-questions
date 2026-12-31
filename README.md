@@ -9,6 +9,7 @@
 | [0049-group-anagrams](https://github.com/kushagrakadyan/DSA-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kushagrakadyan/DSA-questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/kushagrakadyan/DSA-questions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
 | [0169-majority-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0169-majority-element/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/kushagrakadyan/DSA-questions/tree/main/0242-valid-anagram/) | Easy |
@@ -124,6 +125,7 @@
 | [0119-pascals-triangle-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/kushagrakadyan/DSA-questions/tree/main/0120-triangle/) | Medium |
 | [0130-surrounded-regions](https://github.com/kushagrakadyan/DSA-questions/tree/main/0130-surrounded-regions/) | Medium |
+| [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
 | [0169-majority-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0169-majority-element/) | Easy |
 | [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
 | [0198-house-robber](https://github.com/kushagrakadyan/DSA-questions/tree/main/0198-house-robber/) | Medium |
@@ -237,6 +239,7 @@
 | [0119-pascals-triangle-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/kushagrakadyan/DSA-questions/tree/main/0120-triangle/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
+| [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
 | [0198-house-robber](https://github.com/kushagrakadyan/DSA-questions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0213-house-robber-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/kushagrakadyan/DSA-questions/tree/main/0279-perfect-squares/) | Medium |
@@ -260,6 +263,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/kushagrakadyan/DSA-questions/tree/main/0070-climbing-stairs/) | Easy |
+| [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -318,6 +322,7 @@
 | [0067-add-binary](https://github.com/kushagrakadyan/DSA-questions/tree/main/0067-add-binary/) | Medium |
 | [0125-valid-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0125-valid-palindrome/) | Easy |
 | [0132-palindrome-partitioning-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
+| [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
 | [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
 | [0214-shortest-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0214-shortest-palindrome/) | Hard |
 | [0242-valid-anagram](https://github.com/kushagrakadyan/DSA-questions/tree/main/0242-valid-anagram/) | Easy |
@@ -555,6 +560,7 @@
 | [0022-generate-parentheses](https://github.com/kushagrakadyan/DSA-questions/tree/main/0022-generate-parentheses/) | Medium |
 | [0089-gray-code](https://github.com/kushagrakadyan/DSA-questions/tree/main/0089-gray-code/) | Medium |
 | [0095-unique-binary-search-trees-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
+| [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -562,4 +568,8 @@
 | [0096-unique-binary-search-trees](https://github.com/kushagrakadyan/DSA-questions/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kushagrakadyan/DSA-questions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/kushagrakadyan/DSA-questions/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
 <!---LeetCode Topics End-->
