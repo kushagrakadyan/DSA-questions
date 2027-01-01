@@ -127,6 +127,7 @@
 | [0120-triangle](https://github.com/kushagrakadyan/DSA-questions/tree/main/0120-triangle/) | Medium |
 | [0130-surrounded-regions](https://github.com/kushagrakadyan/DSA-questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
+| [0152-maximum-product-subarray](https://github.com/kushagrakadyan/DSA-questions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0169-majority-element/) | Easy |
 | [0174-dungeon-game](https://github.com/kushagrakadyan/DSA-questions/tree/main/0174-dungeon-game/) | Hard |
 | [0179-largest-number](https://github.com/kushagrakadyan/DSA-questions/tree/main/0179-largest-number/) | Medium |
@@ -244,6 +245,7 @@
 | [0120-triangle](https://github.com/kushagrakadyan/DSA-questions/tree/main/0120-triangle/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0140-word-break-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0140-word-break-ii/) | Hard |
+| [0152-maximum-product-subarray](https://github.com/kushagrakadyan/DSA-questions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0174-dungeon-game](https://github.com/kushagrakadyan/DSA-questions/tree/main/0174-dungeon-game/) | Hard |
 | [0198-house-robber](https://github.com/kushagrakadyan/DSA-questions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/kushagrakadyan/DSA-questions/tree/main/0213-house-robber-ii/) | Medium |
