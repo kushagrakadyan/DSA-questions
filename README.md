@@ -107,6 +107,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kushagrakadyan/DSA-questions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0015-3sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0027-remove-element/) | Easy |
 | [0036-valid-sudoku](https://github.com/kushagrakadyan/DSA-questions/tree/main/0036-valid-sudoku/) | Medium |
@@ -305,6 +306,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/kushagrakadyan/DSA-questions/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0169-majority-element/) | Easy |
@@ -451,6 +453,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/kushagrakadyan/DSA-questions/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/kushagrakadyan/DSA-questions/tree/main/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/kushagrakadyan/DSA-questions/tree/main/0125-valid-palindrome/) | Easy |
